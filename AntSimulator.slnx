@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AntSimulator.vcxproj" Id="9ac4e36e-aaa3-4a87-90e2-65755209c643" />
+</Solution>
