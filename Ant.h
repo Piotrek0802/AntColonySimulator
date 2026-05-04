@@ -3,17 +3,17 @@
 #include "BaseObject.h"
 #include "SimulationConstants.h"
 
-class Ant : protected BaseObject
+class Ant : public BaseObject
 {
 protected:
-	double antSpeed;
-	double antHealth;
-	double antAttack;
-	double antDistanceView;
-	bool antCanCarry;
-	bool antIsCarrying;
+	float m_Speed;
+	float m_Health;
+	float m_Attack;
+	float m_DistanceView;
+	bool m_CanCarry;
+	bool m_IsCarrying;
 
-	AntState antStatus;
+	AntStatus m_Status;
 public:
 };
 

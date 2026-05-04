@@ -130,10 +130,27 @@
     <ClCompile Include="Ant.cpp" />
     <ClCompile Include="AntSimulator.cpp" />
     <ClCompile Include="BaseObject.cpp" />
+    <ClCompile Include="CarrierAnt.cpp" />
+    <ClCompile Include="Leaf.cpp" />
+    <ClCompile Include="Predator.cpp" />
+    <ClCompile Include="Resource.cpp" />
+    <ClCompile Include="ScoutAnt.cpp" />
+    <ClCompile Include="SimulationEngine.cpp" />
+    <ClCompile Include="SoldierAnt.cpp" />
+    <ClCompile Include="Water.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Ant.h" />
     <ClInclude Include="BaseObject.h" />
+    <ClInclude Include="CarrierAnt.h" />
+    <ClInclude Include="Leaf.h" />
+    <ClInclude Include="Predator.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="ScoutAnt.h" />
+    <ClInclude Include="SimulationConstants.h" />
+    <ClInclude Include="SimulationEngine.h" />
+    <ClInclude Include="SoldierAnt.h" />
+    <ClInclude Include="Water.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -6,8 +6,17 @@ enum class SimStatus {
 	Stopped
 };
 
-enum class AntState {
+enum class AntStatus {
 	Searching,
 	Returning,
 	Wandering
+};
+
+enum class ShapeStatus {
+	Circle,
+	CircleEmp,
+	Square,
+	SquareEmp,
+	Hexagon,
+	HexagonEmp
 };
