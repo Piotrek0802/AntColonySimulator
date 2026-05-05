@@ -6,14 +6,16 @@
 class Ant : public BaseObject
 {
 protected:
-	float m_Speed;
-	float m_Health;
-	float m_Attack;
-	float m_DistanceView;
-	bool m_CanCarry;
-	bool m_IsCarrying;
+	float m_Speed=5;
+	float m_Health=10;
+	float m_Attack=2;
+	float m_DistanceView=10;
+	bool m_CanCarry=true;
+	bool m_IsCarrying=false;
 
-	AntStatus m_Status;
+	AntStatus m_Status=AntStatus::Wandering;
+	ColonyID m_ColonyID;
 public:
+	Ant(ColonyID _colonyID); 
 };
 

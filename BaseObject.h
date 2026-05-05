@@ -7,14 +7,14 @@ class BaseObject
 {
 private:
 protected:
-	float m_shapeSize;
-	sf::Color m_shapeColor;
-	sf::Vector2f m_position;
+	float m_shapeSize=5;
+	sf::Color m_shapeColor=sf::Color::White;
+	sf::Vector2f m_position = { 0,0 };
 
 	ShapeStatus m_shapeStatus;
 public:
 	virtual ~BaseObject() = default;
-	virtual void draw() = 0;
-	virtual void update() = 0;
+	virtual void draw(sf::RenderWindow& window) = 0;
+	virtual void update(float dt) = 0;
 };
 

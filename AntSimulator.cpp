@@ -1,4 +1,7 @@
-﻿int main() {
-	//dziala imgui i sfml
+﻿#include "SimulationEngine.h"
+
+int main() {
+	SimulationEngine engine;
+	engine.start();
     return 0;
 }
