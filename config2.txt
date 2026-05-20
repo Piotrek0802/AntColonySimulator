@@ -1,0 +1,47 @@
+# ===== CONFIG 2 – AGRESYWNY CYKL (dramatyczne wahania) =====
+# Populacja gwaltownie rosnie, a potem gwaltownie spada.
+# Wykres = stroma sinusoida z duzymi amplitudami. Moze dojsc do
+# sytuacji gdy jedna kolonia "wygrywa" i inne sa na minimalnej populacji.
+
+startPop=15
+minPopulation=3
+maxPopulation=300
+
+hpScout=40
+hpSoldier=120
+hpCarrier=80
+
+speedScout=95
+speedSoldier=75
+speedCarrier=65
+
+attackSoldier=25
+attackScout=8
+attackCarrier=3
+attackCooldown=0.7
+
+# Srednia ilosc zasobow – trudniejsza do utrzymania przy duzej populacji
+resourceSpawnInterval=1.2
+resourceSpawnChance=0.10
+resourceSpreadChance=0.10
+resourceMaxCount=160
+resourceStartAmount=100
+cargoValue=35
+
+# Szybka oscylacja: konsumpcja wysoka, spawn szybki gdy jedzenie, smierc szybka
+fungusConsumptionPerAnt=0.030
+fungusRegenRate=5.0
+fungusStarvationRate=3.0
+fungusStartFood=500
+fungusStartWater=500
+spawnInterval=1.0
+starvationInterval=1.0
+antStarvationRate=0.5
+
+antMinAge=200
+antMaxAge=500
+
+pheromoneDecayRate=0.990
+scoutPheromoneStrength=8.0
+carrierPheromoneStrength=15.0
+foodSignalStrength=500.0

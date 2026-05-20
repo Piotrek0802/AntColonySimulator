@@ -1,0 +1,47 @@
+# ===== CONFIG 1 – LAGODNY CYKL (malo dramatyczny) =====
+# Populacja rosnie powoli, spada powoli.
+# Kolonie wspolzyja, zadna nie wymiera. Wykres = plaska sinusoida.
+# Dobry do obserwacji zachowan feromonowych bez stresu populacyjnego.
+
+startPop=30
+minPopulation=10
+maxPopulation=150
+
+hpScout=80
+hpSoldier=200
+hpCarrier=150
+
+speedScout=70
+speedSoldier=55
+speedCarrier=45
+
+attackSoldier=8
+attackScout=3
+attackCarrier=1
+attackCooldown=1.5
+
+# Duzo zasobow – mrowki rzadko gloduoja
+resourceSpawnInterval=0.8
+resourceSpawnChance=0.20
+resourceSpreadChance=0.20
+resourceMaxCount=250
+resourceStartAmount=200
+cargoValue=60
+
+# Wolna oscylacja: konsumpcja niska, spawn szybki, smierc wolna
+fungusConsumptionPerAnt=0.010
+fungusRegenRate=4.0
+fungusStarvationRate=1.0
+fungusStartFood=1000
+fungusStartWater=1000
+spawnInterval=1.5
+starvationInterval=3.0
+antStarvationRate=0.15
+
+antMinAge=500
+antMaxAge=900
+
+pheromoneDecayRate=0.997
+scoutPheromoneStrength=4.0
+carrierPheromoneStrength=8.0
+foodSignalStrength=250.0

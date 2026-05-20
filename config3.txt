@@ -1,0 +1,50 @@
+# ===== CONFIG 3 – WALKA O PRZETRWANIE (jedna kolonia wygrywa) =====
+# Zasoby sa rzadkie. Mrowki aktywnie walcza ze soba.
+# Zolnierze maja duze obrazenia – jedna kolonia moze zdominowac reszte.
+# Inne kolonie schodza do minimalnej populacji lub zostaja z nia na dlugo.
+# Populacja przypomina sinusoide tylko dla zwycieskiej kolonii;
+# przegrane maja plask lub powolny wzrost.
+
+startPop=20
+minPopulation=3
+maxPopulation=250
+
+hpScout=35
+hpSoldier=180
+hpCarrier=70
+
+speedScout=100
+speedSoldier=80
+speedCarrier=55
+
+# Wysokie obrazenia – walki miedzy koloniami sa decydujace
+attackSoldier=35
+attackScout=10
+attackCarrier=4
+attackCooldown=0.5
+
+# Bardzo malo zasobow – kolonii ciezko sie utrzymac
+resourceSpawnInterval=1.5
+resourceSpawnChance=0.06
+resourceSpreadChance=0.08
+resourceMaxCount=100
+resourceStartAmount=80
+cargoValue=30
+
+# Konsumpcja umiarkowna, ale zasobow jest malo → szybkie wyglodzenie przy duzej pop.
+fungusConsumptionPerAnt=0.025
+fungusRegenRate=2.0
+fungusStarvationRate=2.5
+fungusStartFood=400
+fungusStartWater=400
+spawnInterval=2.5
+starvationInterval=1.2
+antStarvationRate=0.4
+
+antMinAge=150
+antMaxAge=400
+
+pheromoneDecayRate=0.985
+scoutPheromoneStrength=10.0
+carrierPheromoneStrength=20.0
+foodSignalStrength=600.0

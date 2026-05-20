@@ -1,0 +1,57 @@
+# ===== KONFIGURACJA SYMULATORA MROWEK =====
+# DOMYSLNA – cykl sinusoidalny (Lotka-Volterra)
+# Populacja oscyluje: wzrost → pik → glod → spadek → odbudowa → powtorzenie
+# Zmien wartosci i kliknij RESET aby zobaczyc efekty (bez rekompilacji).
+
+# --- Populacja startowa i granice ---
+startPop=25
+minPopulation=5
+maxPopulation=200
+
+# --- Punkty zycia mrowek ---
+hpScout=50
+hpSoldier=150
+hpCarrier=100
+
+# --- Szybkosci mrowek (px/s) ---
+speedScout=80
+speedSoldier=60
+speedCarrier=50
+
+# --- Balans walki ---
+attackSoldier=15
+attackScout=5
+attackCarrier=2
+attackCooldown=1.0
+
+# --- Zasoby na mapie ---
+# Zasoby odradzaja sie umiarkowanie – mrowki sa w stanie je zuzyc przy duzej populacji
+resourceSpawnInterval=1.0
+resourceSpawnChance=0.12
+resourceSpreadChance=0.12
+resourceMaxCount=180
+resourceStartAmount=120
+cargoValue=40
+
+# --- Grzybnia i cykl zycia (Lotka-Volterra) ---
+# Kluczowe parametry oscylacji:
+#   duza populacja → fast consumption → fungus → 0 → starvation → spadek pop.
+#   mala populacja → maly consumption → fungus odrasta → spawn → wzrost pop.
+fungusConsumptionPerAnt=0.018
+fungusRegenRate=2.5
+fungusStarvationRate=1.8
+fungusStartFood=600
+fungusStartWater=600
+spawnInterval=2.0
+starvationInterval=1.8
+antStarvationRate=0.25
+
+# --- Wiek mrowek (sekundy symulacji) ---
+antMinAge=300
+antMaxAge=700
+
+# --- Feromony ---
+pheromoneDecayRate=0.995
+scoutPheromoneStrength=5.0
+carrierPheromoneStrength=10.0
+foodSignalStrength=300.0
